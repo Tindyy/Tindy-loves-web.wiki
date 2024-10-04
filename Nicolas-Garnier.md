@@ -36,3 +36,10 @@ Vibe: playfull, quirky, fun, raw, creative
 
 Website: [Lief Amsterdam](https://liefamsterdam.nl/)
 
+On this websites it already starts with the loading screen. Lief Amsterdam's logo is displayed in a very playful way serving as a loading screen before seeing the website. When loaded in u can see an automatically played video that shows what the company has to offer with a small text at the bottom center saying "scroll" to invite the user to scroll down to find out more.
+
+This website has a lot of interactions and animations. A lot of these are triggered by a scroll like text appearing and dissapearing when scrolling. Again here u can see highligted text to put more focus on certain parts or words of the text. 
+
+On the [areas page](https://liefamsterdam.nl/areas) u can see pictures and information about the spaces u can rent. The images have a bouncy animation which is in contrast to the text wich has no animation except for a simple fade in/out transition when entering a new space.
+
+
