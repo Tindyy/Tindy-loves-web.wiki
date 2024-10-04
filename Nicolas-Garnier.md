@@ -3,6 +3,9 @@
 
 Visit his website: [NicoComputer](https://nico.computer/)
 
+A book recommended by Nico:
+[Nature of code](https://natureofcode.com/)
+
 ## About Nicolas Garnier
 
 Nicolas started freelancing in 2018, collaborating with agencies, products, and start-ups on websites, apps, and everything related to code. His main focus is on animations and interactions.  
