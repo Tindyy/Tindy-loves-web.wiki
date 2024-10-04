@@ -13,6 +13,7 @@ Using the following; JS, CSS, WebGL, processing, Unity, GenAI, and LLM he builds
 Animation is a way to create anticipation and surprise the user. Animations and interactions keeps the users attention on the website and motivates the user to take a further look. 
 But not only u use animations and interactions for user engagement but u could also use it to solve design- or technical challenges.
 
+
 Lets take a look at some websites that Nicolas has worked on.
 
 ### Vita
@@ -41,5 +42,18 @@ On this websites it already starts with the loading screen. Lief Amsterdam's log
 This website has a lot of interactions and animations. A lot of these are triggered by a scroll like text appearing and dissapearing when scrolling. Again here u can see highligted text to put more focus on certain parts or words of the text. 
 
 On the [areas page](https://liefamsterdam.nl/areas) u can see pictures and information about the spaces u can rent. The images have a bouncy animation which is in contrast to the text wich has no animation except for a simple fade in/out transition when entering a new space.
+
+
+
+***
+
+Animation might not work for every client, they can be very busy and in your face and some clients simply just want a website that shows their product/service in a not-so-extra way. 
+Not ONLY might the client not be interested in so many animations but think about your target audience. for example when u want to visit ur bank's website ur not looking for so many animations, u just want the information ur looking for without any unnecessary extra steps and unclarities.
+
+When using animations, KNOW YOUR AUDIENCE!
+
+To give a counter-example.
+
+***
 
 
