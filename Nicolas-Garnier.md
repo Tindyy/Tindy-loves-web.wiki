@@ -1,71 +1,61 @@
 
-Independent creative developer.
+**Independent Creative Developer**
 
-See here his website [NicoComputer](https://nico.computer/)
+Visit his website: [NicoComputer](https://nico.computer/)
 
 ## About Nicolas Garnier
 
-He started freelancing in 2018 and working with agencies products and start-ups on websites, apps, and everything with code. His main focus is animations and interactions.
-Using the following; JS, CSS, WebGL, processing, Unity, GenAI, and LLM he builds amazing websites and incorporates the most amazing visuals using animations and interactions. 
+Nicolas started freelancing in 2018, collaborating with agencies, products, and start-ups on websites, apps, and everything related to code. His main focus is on animations and interactions.  
+Using technologies such as JS, CSS, WebGL, Processing, Unity, GenAI, and LLM, he builds stunning websites, incorporating captivating visuals through animations and interactions.
 
 ## HOW CAN ANIMATIONS TELL A STORY?
 
-Animation is a way to create anticipation and surprise the user. Animations and interactions keeps the users attention on the website and motivates the user to take a further look. 
-But not only u use animations and interactions for user engagement but u could also use it to solve design- or technical challenges.
+Animation creates anticipation and surprises the user. Animations and interactions keep the user's attention on the website and encourage them to explore further.  
+Animations and interactions not only enhance user engagement but can also solve design or technical challenges.
 
-
-Lets take a look at some websites that Nicolas has worked on.
+Let's take a look at some of the websites Nicolas has worked on:
 
 ### Vita
-Type: Architecture studio
+**Type**: Architecture studio  
+**Vibe**: Modern, elegant, refined  
+**Website**: [Vita Architecture](https://vitaarchitecture.com/)
 
-Vibe: Modern, elegant, refined
+The first thing you see when opening the website is the portal, which is shaped like an arch that mirrors the company's logo. This portal is not only an eye-catcher but also functions as an actual gateway to a video showcasing the company. A button on the right side of the portal hints that there's something to discover behind it.
 
-Website: [Vita Architecture](https://vitaarchitecture.com/)
+As you scroll down the website, you’ll notice several animations, such as text and images appearing.
 
-The first thing u see when opening the website is the portal. It has the shape of an arch which u can find back in the logo of the company. This portal is not only used as an eye catcher but it serves as an actual portal taking u to a video that shows of the company. The button on the right side of the portal shows u that there is something to find behind the portal.
-
-When scrolling down on the website u can see a couple of animations, for example, text and images appearing. 
-
-On the [product page](https://vitaarchitecture.com/projects/) u can find the various projects this company has worked on. This list could've been a very boring long list, however a playfull scroll interaction keeps the user interacted and motivates the user to interact with the website and keep the user interested in the projects of this company. Also by highlighting text they let the user know/clarify which project the user is looking at. 
+On the [projects page](https://vitaarchitecture.com/projects/), you’ll find the various projects this company has worked on. What could have been a long, monotonous list is made more engaging through a playful scroll interaction that keeps the user engaged and motivates them to interact with the website. Highlighted text also helps clarify which project the user is currently viewing.
 
 ### Lief Amsterdam
+**Type**: Event hosting, room rentals  
+**Vibe**: Playful, quirky, fun, raw, creative  
+**Website**: [Lief Amsterdam](https://liefamsterdam.nl/)
 
-Type: Event hosting room rentals
+This website sets the tone right from the loading screen. Lief Amsterdam’s logo is presented in a playful way as the page loads. Once loaded, a video showcasing the company’s offerings begins automatically, with a small text at the bottom center that says “scroll,” inviting users to discover more.
 
-Vibe: playfull, quirky, fun, raw, creative
+The website features many interactions and animations, with much of the content triggered by scrolling, such as text appearing and disappearing. Here too, highlighted text draws attention to certain words or sections.
 
-Website: [Lief Amsterdam](https://liefamsterdam.nl/)
-
-On this websites it already starts with the loading screen. Lief Amsterdam's logo is displayed in a very playful way serving as a loading screen before seeing the website. When loaded in u can see an automatically played video that shows what the company has to offer with a small text at the bottom center saying "scroll" to invite the user to scroll down to find out more.
-
-This website has a lot of interactions and animations. A lot of these are triggered by a scroll like text appearing and dissapearing when scrolling. Again here u can see highligted text to put more focus on certain parts or words of the text. 
-
-On the [areas page](https://liefamsterdam.nl/areas) u can see pictures and information about the spaces u can rent. The images have a bouncy animation which is in contrast to the text wich has no animation except for a simple fade in/out transition when entering a new space.
-
-
+On the [areas page](https://liefamsterdam.nl/areas), you can view pictures and information about the spaces available for rent. The images have a bouncy animation, while the accompanying text is static, with only a simple fade in/out transition when switching between spaces.
 
 ***
 
-Animation might not work for every client, they can be very busy and in your face and some clients simply just want a website that shows their product/service in a not-so-extra way. 
-Not ONLY might the client not be interested in so many animations but think about your target audience. for example when u want to visit ur bank's website ur not looking for so many animations, u just want the information ur looking for without any unnecessary extra steps and unclarities.
+Animations may not suit every client. They can sometimes feel overwhelming or distracting, and some clients may simply prefer a website that showcases their product or service in a straightforward manner.  
+It’s not just about what the client wants—think about your target audience. For example, when visiting your bank’s website, you likely aren't looking for flashy animations. You just want the information you need, quickly and clearly, without extra steps or distractions.
 
-When using animations, KNOW YOUR AUDIENCE!
+When using animations, **KNOW YOUR AUDIENCE!**
 
-To give a counter-example:
+To give a contrasting example:
 
 ***
 
 ### Alcest
+**Type**: Music/art  
+**Vibe**: Artistic  
+**Website**: [Alcest](https://alcestmusic.com/)
 
-Type: Music/ art
+This design is much more peaceful compared to the previous examples. There’s a clear focus on the artistic vibe, with the art itself taking center stage. The interactions are very smooth, complementing the experience without overwhelming it.
 
-Vibe: artistic
+Notably, the navbar is fixed in place, while the background changes as you scroll. In some sections of the website, the text changes color, opacity, or is highlighted with a white background, such as in the list of tour dates.
 
-Website: [Alcest](https://alcestmusic.com/)
+However, the animations and interactions on this website are minimal, fitting the overall tone.
 
-This design is very peaceful in comparison to the previous designs. U can see an emphasis on the artistic vibe by using the art as a cover and only having a very smooth interaction when scrolling down.
-
-As is noticeable u can see that the navbar is in a fixed position, however the background changes. here u can see that in some parts of the websites the text will change in color, opacity or gets a white background(as u can see by the list of dates). 
-
-But on this website the animation and interactions are very minimal.
