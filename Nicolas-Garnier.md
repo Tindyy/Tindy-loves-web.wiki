@@ -52,8 +52,18 @@ Not ONLY might the client not be interested in so many animations but think abou
 
 When using animations, KNOW YOUR AUDIENCE!
 
-To give a counter-example.
+To give a counter-example:
 
 ***
 
+### Alcest
 
+Type: Music/ art
+
+Vibe: artistic
+
+Website: [Alcest](https://alcestmusic.com/)
+
+This design is very peaceful in comparison to the previous designs. U can see an emphasis on the artistic vibe by using the art as a cover and only having a very smooth interaction when scrolling down.
+
+As is noticeable u can see that the navbar is in a fixed position, however the background changes. here u can see that in some parts of the websites the text will change in color, opacity or gets a white background(as u can see by the list of dates). 
