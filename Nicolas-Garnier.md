@@ -55,7 +55,31 @@ To give a contrasting example:
 
 This design is much more peaceful compared to the previous examples. There’s a clear focus on the artistic vibe, with the art itself taking center stage. The interactions are very smooth, complementing the experience without overwhelming it.
 
-Notably, the navbar is fixed in place, while the background changes as you scroll. In some sections of the website, the text changes color, opacity, or is highlighted with a white background, such as in the list of tour dates.
+Notably, the navbar is fixed in place, while the background changes as you scroll. In some sections of the website it changes the layout
+, the text changes color, opacity, or is highlighted with a white background, such as in the list of tour dates.
 
 However, the animations and interactions on this website are minimal, fitting the overall tone.
 
+
+***
+
+A brand WILL be assiciated with its website, so when creating such websites make sure to check/know the following things before starting.
+
+- Know ur target audience
+- How would things look in real life? -> think of blur, shadow, size, etc.
+- How to keep ur user interested.
+- Word use is very important to guide a user through the websites and interactions.
+- Use different states for buttons
+- Animation takes time, and time is money. (does it fit within budget)
+- Broken interactions WILL be associated with the brand as well (will not be in a positive way)
+
+
+***
+
+## Conclusion
+
+- Animations and interactions are an extension of an original intent.
+
+- be open minded
+
+- Be ready to spend a lot of time on it
